@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laptop Screen Problems: Black Screen, Lines and Flicker, Diagnosed Step by Step</title>
+<meta name="description" content="Diagnose a laptop screen that is black, lined or flickering. Safe step-by-step checks, the external monitor test, and when the panel is the fault.">
+<style>
+body{font-family:Georgia,serif;line-height:1.65;color:#222;max-width:720px;margin:0 auto;padding:24px 18px;background:#fff}
+h1{font-size:1.7em;line-height:1.3}h2{font-size:1.25em;margin-top:1.6em;color:#123}
+p{margin:0 0 1em}.byline{color:#555;font-size:.9em}
+.tw{overflow-x:auto;margin:0 0 1em}.tw table{border-collapse:collapse;min-width:560px;width:100%}
+.tw th,.tw td{border:1px solid #ccc;padding:8px 10px;text-align:left;font-size:.95em}
+.tw th{background:#f2f2f2}
+ul{margin:0 0 1em;padding-left:1.3em}li{margin-bottom:.4em}
+.note{background:#f6f6f0;border-left:4px solid #888;padding:10px 14px;margin:0 0 1em}
+a{color:#0b5cad}
+</style>
+</head>
+<body>
+<h1>Laptop Screen Problems: Black Screen, Lines and Flicker, Diagnosed Step by Step</h1>
+<p class="byline">By Michael Ford, Computer Buddy</p>
+<p>A laptop screen that goes black, fills with lines or will not stop flickering looks like one problem, but it is really three problems that happen to share one panel. A black screen can mean the picture never arrived, the backlight went out, or the laptop never woke up at all. Lines usually mean the picture is being damaged somewhere between the graphics chip and the glass. Flicker usually means the picture is fine but the timing between the computer and the screen is wrong. Each of those has a different fix, and the cheapest way to find it is to test in the right order instead of buying parts. This guide works through the symptoms one at a time, using the checks in our laptop screen guide: <a href="https://pchelppro.co.uk/computer-screen-problems-laptop/">https://pchelppro.co.uk/computer-screen-problems-laptop/</a></p>
+
+<h2>The three symptoms, and what each one points to</h2>
+<p>Start by naming what you can actually see, because the symptom narrows the search more than anything else. A screen that stays completely black while the laptop itself seems alive — fan turning, keyboard lights on — is different from a screen that shows a faint image if you look closely. A single thin stripe in one fixed place is different from several coloured bars spread across the display. And a picture that is perfect except for a regular blink is different again.</p>
+<p>Black screens divide into two groups. In the first, nothing at all is displayed, not even a startup logo, and the laptop may or may not be running. In the second, the display is extremely dark but a faint desktop or startup image is visible when you shine a torch across the panel at an angle in a dark room. That faint image matters: it means the picture signal is reaching the screen while the backlight — the light behind an LCD panel — is not working. The repair path for a backlight fault is not the same as for a missing picture.</p>
+<p>Lines divide by pattern. One thin line in a fixed position, several evenly spaced coloured lines, and one wide band covering part of the screen are the three patterns that show up most often. Lines can be black, white, or coloured in red, green, blue or magenta. A single line points at the panel or the signal path. Several coloured lines spread evenly usually point at the same two places. A wide band is more often panel damage. Lines that change colour, blink, or move when you drag a window are a signal problem rather than a panel problem, because the picture is being disturbed on its way to the screen.</p>
+<p>Flicker divides by timing. If it began straight after a Windows update or a driver change, software is the likelier cause. If it happens from the moment the laptop starts, or gets worse when you move the lid, hardware is likelier. If it only appears inside one program, that program is the suspect, not the screen.</p>
+
+<h2>What causes laptop screen problems?</h2>
+<p>Laptop screens share the same five causes as desktop monitors, with one extra that only laptops have. The five are: a damaged or loose video connection, an outdated graphics driver, display settings that do not match the screen, failing graphics hardware, and a damaged panel. The laptop-only addition is the thin internal display cable that runs through the hinge from the base of the machine into the lid. That cable flexes every time the lid opens and closes, and it can work loose or wear where it bends.</p>
+<p>The connection matters more than people expect. On a laptop the connection is internal, so you cannot simply swap a cable the way you can on a desktop monitor, but the logic is the same: a poor connection corrupts the picture. Bent or broken pins in a connector, a cable that has come partly loose, or a low-quality cable all produce the same kind of fault. On a desktop monitor, HDMI, DisplayPort, DVI and VGA cables all show this. On a laptop, the equivalent weak point is the internal cable and its connectors at each end.</p>
+<p>Graphics drivers are the next suspect. The driver is the software that turns what the computer is doing into the image signal the screen receives, and it comes from NVIDIA, AMD, Intel, or the laptop manufacturer. An outdated driver can produce lines, flicker, and wrong colours. A driver that has just been updated can do the same thing if the new version does not suit the machine. That is why the fix is sometimes to update the driver and sometimes to roll it back.</p>
+<p>Settings are the cheapest cause of all, which is why they are worth checking early. A resolution that does not match the screen's native resolution can produce lines and a distorted picture, and a refresh rate the panel does not support can produce flicker. For LCD screens, 60 Hz is the most common refresh rate, and it is the sensible rate to use while testing.</p>
+<p>Failing graphics hardware and panel damage are the two expensive causes, and the whole point of the tests below is to tell them apart before spending money. Graphics hardware failure can produce a single set of vertical lines, and panel damage shows as diagonal or jagged lines, cracks, black patches, or ink-like bleeding inside the display. A cracked panel cannot be repaired with software, and no driver update will mend it.</p>
+
+<h2>First checks that cost nothing</h2>
+<p>Before opening anything or ordering anything, run the checks that need no tools and take minutes. First, turn the brightness all the way up. It sounds too simple to matter, but a screen that looks black is sometimes only a screen with the brightness turned down, and the brightness keys are easy to press by accident.</p>
+<p>Second, restart the laptop properly and, if it has a removable battery, take the battery out, unplug the charger, hold the power button down for about fifteen seconds, then put everything back and start it again. A restart clears temporary glitches that cause lines and flicker, and a full power cycle resets the display's own processing. Do this once, properly, rather than several times in a hurry.</p>
+<p>Third, do the torch test on a dark screen. In a dark room, shine a torch across the panel at an angle and look closely for a faint image. If you can make out the desktop or a startup logo, the picture is there and the backlight has failed. If nothing at all is visible, the picture itself is missing, which points further back toward the cable, the graphics hardware, or the laptop not starting at all.</p>
+<p>Fourth, take a screenshot. On Windows, press the Print Screen key or use the Snipping Tool; the captured image is a picture of what the computer thinks it is displaying. If the lines or artefacts appear in the screenshot, the fault is in the graphics chip, the driver, the software, or the image being rendered — the panel is only showing what it was sent. If the screenshot is clean while the physical screen still looks wrong, the fault is in the panel, the cable, the connector, the backlight, or the colour profile.</p>
+<p>Fifth, move the lid slowly through its normal range and watch the screen. Do not twist it. If the picture changes, disappears, or flickers at particular hinge angles, the display cable or its routing through the hinge becomes a strong suspect. A fault that comes and goes with lid position is a cable fault far more often than it is a panel fault.</p>
+
+<h2>The external monitor test: the single most useful check</h2>
+<p>If you can borrow a television or a separate monitor and an HDMI cable, this one test settles more than all the others combined. Connect the laptop to the external display and see what it shows.</p>
+<p>If the external monitor shows a normal picture while the laptop's own screen stays faulty, the problem is in the laptop's panel, its internal display cable, or the panel's power and backlight circuit. The graphics chip and driver are working, because they are producing a clean picture for the other screen. The next step is to check the cable and the panel model before replacing anything, because a new panel will not cure a worn cable.</p>
+<p>If both the internal and the external displays show the same corruption — the same lines, the same flicker, the same wrong colours — the fault is not in the laptop's screen at all. It is in the graphics driver, an application, the operating system, the graphics hardware, or the motherboard. Do not order a screen until the graphics path has been investigated, because the new screen would show exactly the same fault.</p>
+<p>The same logic works in reverse. If the laptop's screen is faulty but you have no external monitor, the built-in screen test that most laptop makers provide is the equivalent check. Lines that appear during the maker's own test are in the screen hardware, and no driver reaches them. Lines that appear only after Windows loads, and not during startup, point at the driver, an application, a refresh setting, or a power setting instead.</p>
+
+<h2>Diagnosing in order: seven steps</h2>
+<p>Work through these steps in order, and stop as soon as the fault clears. Each step is cheap, and each one rules something out.</p>
+<p><strong>1. Restart and power cycle.</strong> Restart the laptop and, as above, do a full power cycle with the charger and battery removed. A restart clears temporary glitches; the power cycle resets the display processing.</p>
+<p><strong>2. Check brightness and the basics.</strong> Brightness to maximum, and check that no display setting has dimmed the screen. If the fault began after a settings change, undo that change first.</p>
+<p><strong>3. Test with an external monitor.</strong> As described above, this separates a panel or cable fault from a graphics fault in one move.</p>
+<p><strong>4. Try Safe Mode.</strong> If the picture is wrong only after Windows loads, start in Safe Mode. A clean picture in Safe Mode points at the display driver, an incompatible application, a refresh setting, or a colour profile. A fault that is present in Safe Mode as well points at hardware.</p>
+<p><strong>5. Set the native resolution and 60 Hz.</strong> Set the resolution to the Recommended value and the refresh rate to 60 Hz while testing. In Windows, the path is Settings, then System, then Display, then Advanced display. On a Mac, it is the Apple menu, then System Settings, then Displays, choosing the default resolution and a fixed 60 Hertz rate.</p>
+<p><strong>6. Update or roll back the graphics driver.</strong> Update the driver from NVIDIA, AMD, Intel, or the laptop manufacturer, restart, and check for lines. If the problem started straight after a driver update, use the Roll Back Driver option in the Driver tab of Device Manager instead. Restart after either change before judging the result.</p>
+<p><strong>7. Test the screen's own diagnostic.</strong> Run the laptop maker's built-in screen test from the startup menu or the support tools. Lines that appear in that test are in the screen hardware. A clean test, with the fault still visible in Windows, points back at the cable, the driver, or the settings.</p>
+<p>For the full breakdown of line patterns, what each pattern means, and the seven fixes in order for a monitor, see: <a href="https://pchelppro.co.uk/vertical-lines-on-computer-monitor/">https://pchelppro.co.uk/vertical-lines-on-computer-monitor/</a></p>
+
+<div class="tw">
+<table>
+<tr><th>What you see</th><th>Likely cause</th><th>First check</th></tr>
+<tr><td>Completely black, laptop seems off</td><td>Power or startup fault, not the screen</td><td>Charger, power lights, fan sound</td></tr>
+<tr><td>Very dark screen, faint image with a torch</td><td>Backlight failure</td><td>Brightness to maximum, then torch test</td></tr>
+<tr><td>Single thin line in one place</td><td>Panel or internal cable</td><td>External monitor test</td></tr>
+<tr><td>Several coloured lines</td><td>Panel, cable, or graphics hardware</td><td>Lines in screenshot? External monitor?</td></tr>
+<tr><td>Lines change when the lid moves</td><td>Internal display cable or hinge routing</td><td>Move lid slowly, watch for change</td></tr>
+<tr><td>Flicker after an update</td><td>Graphics driver or app</td><td>Safe Mode, roll back the driver</td></tr>
+<tr><td>Flicker from startup, or with lid movement</td><td>Cable, panel, or graphics hardware</td><td>External monitor test</td></tr>
+<tr><td>Lines visible during startup</td><td>Hardware fault</td><td>Maker's built-in screen test</td></tr>
+</table>
+</div>
+
+<h2>When it is the panel, and when it is not</h2>
+<p>Three results point firmly at a hardware repair. Lines that remain after a factory reset or a full power cycle, lines that follow the screen when it is tested on a second computer, and diagonal or jagged lines that indicate panel damage all mean the fault sits in the hardware, not in software. Cracks, pressure marks, black patches, and spider-web patterns mean the screen glass is damaged and will need replacement; no setting or driver changes that.</p>
+<p>When the fault is in the panel, the realistic paths are warranty, a professional service, or a replacement screen. Manufacturers advise against opening the screen yourself, because self-repair can void warranty options and cause further damage. That advice is worth taking seriously on a laptop, where the panel is bonded to the lid and the cable runs through the hinge: a wrong move damages the part you are trying to save.</p>
+<p>When the fault is not in the panel — the external monitor is clean, the screenshot is clean, the fault changes with the lid, or Safe Mode is clear — do not buy a screen. A new panel cannot cure a worn cable, and no driver update mends a cracked panel, but the reverse is also true: a cable reseat, a driver rollback, or a settings correction costs nothing and fixes the faults that a new panel would not.</p>
+<p>One last check before spending money: confirm the exact panel model and the cable part before ordering anything, and confirm the warranty position with the manufacturer. Warranty coverage depends on the terms, so contact the manufacturer's support team once the built-in test has shown lines. If the laptop is still covered and the lines are in the hardware, that call is the repair.</p>
+
+<h2>How to prevent laptop screen problems</h2>
+<p>Most screen faults are either wear or damage, and both can be reduced. Use good-quality cables and adapters for any external display, and keep graphics drivers current — but only from the laptop maker or the graphics chip maker, and one change at a time so you know what fixed or caused a problem. Keep the resolution at the screen's native value and the refresh rate at a supported setting. Protect the screen from pressure and impact: never close the lid with a pen, cable, or other object on the keyboard, and never carry the laptop by the corner of the lid. Run the maker's screen test as soon as the first lines appear, rather than waiting to see if they go away on their own — an early test gives a clear answer while the fault is still small, and a clear answer is what stops a cheap cable problem from being misread as a dead screen.</p>
+
+<h2>Questions people ask about laptop screens</h2>
+<p><strong>Can a bad cable cause lines on a laptop screen?</strong> Yes. A loose or damaged internal display cable causes lines, and the fault often changes when the lid moves. The external monitor test separates a cable fault from a panel fault.</p>
+<p><strong>Can software fix a laptop screen?</strong> Software fixes work when the built-in test is clean and the cause is the settings, the driver, or an application. They do not fix a cracked panel or a failed backlight.</p>
+<p><strong>Does a warranty cover screen lines?</strong> Coverage depends on the warranty terms, so contact the manufacturer's support team after the built-in test shows lines.</p>
+<p><strong>Why is my laptop screen flickering?</strong> Flicker usually comes from a display driver issue, an incorrect refresh rate, a software conflict, or a faulty video cable. Flicker that began after an update points at software; flicker present from startup points at hardware.</p>
+<p><strong>Why is my laptop screen black but still running?</strong> The fan turns or the keyboard lights up, but the screen stays dark. The two most common causes are a corrupted graphics driver or a problem with the backlight. Turn the brightness all the way up first, then shine a torch at the screen: a faint image means the picture is there but the backlight is out.</p>
+
+<h2>More guides</h2>
+<p>More from PC Help Pro: our computer help guides on Vercel and Netlify.</p>
+</body>
+</html>
